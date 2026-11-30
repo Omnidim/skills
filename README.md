@@ -50,6 +50,7 @@ In the order you usually need them:
 | [omnidim-build-agent](skills/omnidim-build-agent/SKILL.md) | "Build an agent that books dental appointments" | Designs and builds the agent, gives it a number, tests it with a real call, and rolls a change back if it made things worse |
 | [omnidim-run-campaign](skills/omnidim-run-campaign/SKILL.md) | "Call these 500 leads about the webinar" | Drafts the campaign, adds contacts, checks calling hours and how many calls run at once, then starts it when you say go |
 | [omnidim-build-workflow](skills/omnidim-build-workflow/SKILL.md) | "After each call, send hot leads to Slack" | Builds, tests and turns on the automation |
+| [omnidim-test-agent](skills/omnidim-test-agent/SKILL.md) | "Test my receptionist agent before it goes live" | Plans scenarios from the agent's own tools, chats as the caller with tools that succeed or fail on purpose, judges each chat on what the agent did, and fixes the agent only when you approve |
 | [omnidim-audit-calls](skills/omnidim-audit-calls/SKILL.md) | "Why did yesterday's calls fail?" | Finds the failed calls, reads the transcripts, and sums up an agent or a campaign |
 | [omnidim-onboard-client](skills/omnidim-onboard-client/SKILL.md) | "Set up my new client and get them a number" | For resellers: creates and funds the client account, runs its KYC where the region needs it, and gets it a number |
 
