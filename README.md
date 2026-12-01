@@ -6,7 +6,7 @@
 
 These skills teach your AI assistant to build phone agents on [OmniDimension](https://omnidim.io). You describe the agent you want, and your assistant designs the call with you, sets up the voice and the number, and rings your phone so you can hear the agent before anyone else does.
 
-Say you run a dental clinic. You tell Claude "build an agent that answers our phone and books cleanings". It asks you a few questions, shows you the call plan, connects your calendar, and calls you to test it. If something sounds off on that call, you tell it what to change.
+Say you run a plumbing company. You tell Claude "build an agent that answers our phone and books repair visits". It asks you a few questions, shows you the call plan, connects your calendar, and calls you to test it. If something sounds off on that call, you tell it what to change.
 
 ## Install
 
@@ -47,7 +47,7 @@ In the order you usually need them:
 | Skill | Ask your assistant | What it does |
 |---|---|---|
 | [omnidim-connect](skills/omnidim-connect/SKILL.md) | "Connect to my OmniDimension account" | Connects your account, read-only if you want |
-| [omnidim-build-agent](skills/omnidim-build-agent/SKILL.md) | "Build an agent that books dental appointments" | Designs and builds the agent, gives it a number, tests it with a real call, and rolls a change back if it made things worse |
+| [omnidim-build-agent](skills/omnidim-build-agent/SKILL.md) | "Build an agent that books repair visits for my plumbing company" | Designs and builds the agent, gives it a number, tests it with a real call, and rolls a change back if it made things worse |
 | [omnidim-run-campaign](skills/omnidim-run-campaign/SKILL.md) | "Call these 500 leads about the webinar" | Drafts the campaign, adds contacts, checks calling hours and how many calls run at once, then starts it when you say go |
 | [omnidim-build-workflow](skills/omnidim-build-workflow/SKILL.md) | "After each call, send hot leads to Slack" | Builds, tests and turns on the automation |
 | [omnidim-test-agent](skills/omnidim-test-agent/SKILL.md) | "Test my receptionist agent before it goes live" | Plans scenarios from the agent's own tools, chats as the caller with tools that succeed or fail on purpose, judges each chat on what the agent did, and fixes the agent only when you approve |

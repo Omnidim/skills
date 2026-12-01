@@ -2,7 +2,7 @@
 name: provision_agent
 arguments:
   - name: purpose
-    description: "What the agent should do, in plain language (e.g. 'book dental appointments and answer FAQs')."
+    description: "What the agent should do, in plain language (e.g. 'book repair visits and answer FAQs')."
     required: true
   - name: voice_id
     description: "Optional voice name from listVoices. If omitted, an OmniDimension voice for the agent's language is used."
