@@ -66,10 +66,10 @@
               "expected_behavior": "Calls listCallLogs with a page size of 5 and summarizes each call's agent, duration and outcome. If the account has no calls yet, says so plainly."
             },
             {
-              "description": "Answer a product question from the OmniDimension docs.",
-              "prompt": "How do I connect my own Twilio number to an OmniDimension agent?",
-              "tools_triggered": "searchDocs",
-              "expected_behavior": "Calls searchDocs and answers with the steps from the docs, with a link to the docs page."
+              "description": "Connect a phone number the user already owns, without sharing credentials in the chat.",
+              "prompt": "I have a Twilio number. Connect it to my OmniDimension account.",
+              "tools_triggered": "connectPhoneNumber",
+              "expected_behavior": "Calls connectPhoneNumber with provider twilio and gives the user the omnidim.io link, where they enter their Twilio details. Never asks for the Twilio auth token or any other credential in the chat."
             }
           ],
           "negative": [
