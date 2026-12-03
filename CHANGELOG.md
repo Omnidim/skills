@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.23.1](https://github.com/Omnidim/skills/compare/v0.23.0...v0.23.1) (2026-12-03)
+
+
+### Fixed
+
+* ChatGPT plugin asks for no credentials and moves no credits ([#27](https://github.com/Omnidim/skills/issues/27)) ([3d92549](https://github.com/Omnidim/skills/commit/3d92549021b9304b4eb1ec6e212b75ac7f44a696))
+* drop dental examples so the ChatGPT plugin shows no health workflow ([#25](https://github.com/Omnidim/skills/issues/25)) ([6a66a7c](https://github.com/Omnidim/skills/commit/6a66a7ca376a6837b1f60d131f2b6d22d3177f50))
+
 ## [0.23.0](https://github.com/Omnidim/skills/compare/v0.22.0...v0.23.0) (2026-11-30)
 
 
