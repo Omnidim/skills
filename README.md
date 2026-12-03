@@ -72,6 +72,8 @@ guides/                       short guides the playbooks link to: prompts, voice
 
 Found a step that's wrong or out of date? Open an issue or a pull request. Every change is checked against the OmniDimension MCP server before it merges.
 
+To submit a new ChatGPT plugin version, run `scripts/build-chatgpt-zip.sh` and upload the ZIP at [platform.openai.com/plugins](https://platform.openai.com/plugins). The ZIP carries only the skills OpenAI has reviewed, listed at the top of that script. A skill joins the list only if it runs on the MCP tools alone.
+
 ## License
 
 Apache 2.0
