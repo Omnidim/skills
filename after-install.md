@@ -1,4 +1,4 @@
-# OmniDimension is installed
+# OmniDimension is installed in Hermes
 
 Enable it, then sign in with your OmniDimension account. If you don't have one, the sign-in page lets you make one.
 
