@@ -25,7 +25,24 @@ On Claude Code before version 2.1.275, run `/plugin marketplace add Omnidim/skil
 3. Install **OmniDimension**.
 4. On the plugin's **Connectors** tab, connect OmniDimension and sign in.
 
-**Codex, Cursor, Gemini CLI, Copilot, OpenCode** and [more](https://github.com/vercel-labs/skills#readme):
+**Hermes Agent** (0.23 or later) gets all six skills and the connection:
+
+```
+hermes plugins install Omnidim/skills
+hermes plugins enable omnidim
+hermes mcp add omnidim --url https://mcp.omnidim.io/mcp --auth oauth
+```
+
+The last line opens your browser so you can sign in. Hermes asks you before anything that places a call, sends a message or spends money.
+
+**Codex** connects with two commands. The second one opens your browser so you can sign in:
+
+```
+codex mcp add omnidim --url https://mcp.omnidim.io/mcp
+codex mcp login omnidim
+```
+
+**The skills in Codex, Cursor, Gemini CLI, Copilot, OpenCode** and [more](https://github.com/vercel-labs/skills#readme):
 
 ```
 npx skills add Omnidim/skills --skill '*' -g -y

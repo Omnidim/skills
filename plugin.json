@@ -18,6 +18,13 @@
     "workflows"
   ],
   "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "omnidim": {
+          "trust": "untrusted"
+        }
+      }
+    },
     "com.openai": {
       "interface": {
         "displayName": "OmniDimension",
