@@ -17,5 +17,11 @@
     "voice-agents",
     "call-campaigns",
     "workflows"
-  ]
+  ],
+  "mcpServers": {
+    "omnidim": {
+      "type": "http",
+      "url": "https://mcp.omnidim.io/mcp"
+    }
+  }
 }
