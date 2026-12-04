@@ -37,12 +37,15 @@ The last line opens your browser so you can sign in. Hermes asks you before anyt
 
 What the Hermes plugin does: it adds the skills and a connection to OmniDimension's hosted server, `https://mcp.omnidim.io/mcp`. Each tool call and its arguments go to OmniDimension, and the results (agents, numbers, call transcripts, contacts, messages) come back into Hermes. If you'd rather run the server on your own machine with an API key, use the [npm package](https://github.com/Omnidim/omnidim-mcp-server) instead. Tools can place calls, start campaigns, send WhatsApp messages and buy numbers, and those cost money from your OmniDimension balance. Hermes keeps and refreshes your sign-in. The plugin runs no code on your machine: no shell commands, no background processes and no telemetry.
 
-**Codex** connects with two commands. The second one opens your browser so you can sign in:
+**Codex** gets all the skills and the connection as a plugin:
 
 ```
-codex mcp add omnidim --url https://mcp.omnidim.io/mcp
+codex plugin marketplace add Omnidim/skills
+codex plugin add omnidim@omnidim
 codex mcp login omnidim
 ```
+
+The last line opens your browser so you can sign in.
 
 **Gemini CLI** gets all the skills and the connection as one extension:
 
