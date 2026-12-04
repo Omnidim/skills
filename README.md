@@ -44,7 +44,15 @@ codex mcp add omnidim --url https://mcp.omnidim.io/mcp
 codex mcp login omnidim
 ```
 
-**The skills in Codex, Cursor, Gemini CLI, Copilot, OpenCode** and [more](https://github.com/vercel-labs/skills#readme):
+**Gemini CLI** gets all the skills and the connection as one extension:
+
+```
+gemini extensions install https://github.com/Omnidim/skills
+```
+
+Then start Gemini and run `/mcp auth omnidim` to sign in.
+
+**The skills in Codex, Cursor, Copilot, OpenCode** and [more](https://github.com/vercel-labs/skills#readme):
 
 ```
 npx skills add Omnidim/skills --skill '*' -g -y

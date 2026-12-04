@@ -1,0 +1,10 @@
+{
+  "name": "omnidim",
+  "version": "0.23.1",
+  "description": "Make and take real phone calls from Gemini CLI. Build voice agents, call your customer lists, review call logs, and automate workflows and WhatsApp in your OmniDimension account.",
+  "mcpServers": {
+    "omnidim": {
+      "httpUrl": "https://mcp.omnidim.io/mcp"
+    }
+  }
+}
