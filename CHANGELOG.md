@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.24.1](https://github.com/Omnidim/skills/compare/v0.24.0...v0.24.1) (2026-12-04)
+
+
+### Fixed
+
+* keep one MCP config file so Agent Plugins checks pass ([#35](https://github.com/Omnidim/skills/issues/35)) ([573c516](https://github.com/Omnidim/skills/commit/573c51603a2fcb26ea41d02006145e7d189cad1e))
+
 ## [0.24.0](https://github.com/Omnidim/skills/compare/v0.23.1...v0.24.0) (2026-12-04)
 
 
