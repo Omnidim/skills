@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.24.0](https://github.com/Omnidim/skills/compare/v0.23.1...v0.24.0) (2026-12-04)
+
+
+### Added
+
+* install as a Codex plugin ([#33](https://github.com/Omnidim/skills/issues/33)) ([33d518b](https://github.com/Omnidim/skills/commit/33d518b9974092df1f338c3f78a54eeea7cf809a))
+* install as a Gemini CLI extension ([#32](https://github.com/Omnidim/skills/issues/32)) ([9f58ce1](https://github.com/Omnidim/skills/commit/9f58ce1617b4c6fce8faed909b160ae7ae79f9ff))
+* install as a Hermes plugin, and connect from Codex ([#30](https://github.com/Omnidim/skills/issues/30)) ([28c40e3](https://github.com/Omnidim/skills/commit/28c40e3c52aa18af22382fbcee16ecc4487d41ef))
+
 ## [0.23.1](https://github.com/Omnidim/skills/compare/v0.23.0...v0.23.1) (2026-12-03)
 
 
