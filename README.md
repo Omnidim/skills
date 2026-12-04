@@ -25,7 +25,7 @@ On Claude Code before version 2.1.275, run `/plugin marketplace add Omnidim/skil
 3. Install **OmniDimension**.
 4. On the plugin's **Connectors** tab, connect OmniDimension and sign in.
 
-**Hermes Agent** (0.23 or later) gets all six skills and the connection:
+**Hermes Agent** (0.23 or later) gets all the skills and the connection:
 
 ```
 hermes plugins install Omnidim/skills
