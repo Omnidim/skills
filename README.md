@@ -57,7 +57,7 @@ gemini extensions install https://github.com/Omnidim/skills
 
 Then start Gemini and run `/mcp auth omnidim` to sign in.
 
-**The skills in Codex, Cursor, Copilot, OpenCode** and [more](https://github.com/vercel-labs/skills#readme):
+**The skills in Codex, Grok Build, Copilot, OpenCode** and [more](https://github.com/vercel-labs/skills#readme):
 
 ```
 npx skills add Omnidim/skills --skill '*' -g -y
@@ -65,9 +65,9 @@ npx skills add Omnidim/skills --skill '*' -g -y
 
 **Any other assistant:** copy the folders in [`skills/`](skills) into its skills folder.
 
-The skills work through the [OmniDimension MCP server](https://github.com/Omnidim/omnidim-mcp-server) at `https://mcp.omnidim.io/mcp`. You sign in with your OmniDimension account in the browser, so you need no API key. The Claude Code plugin adds the server for you: run `/mcp` once to sign in. In Cursor or VS Code, one click adds it:
+The skills work through the [OmniDimension MCP server](https://github.com/Omnidim/omnidim-mcp-server) at `https://mcp.omnidim.io/mcp`. You sign in with your OmniDimension account in the browser, so you need no API key. The Claude Code plugin adds the server for you: run `/mcp` once to sign in. In Grok Build (formerly Cursor) or VS Code, one click adds it:
 
-[![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=omnidim&config=eyJ1cmwiOiJodHRwczovL21jcC5vbW5pZGltLmlvL21jcCJ9)
+[![Install in Grok Build](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=omnidim&config=eyJ1cmwiOiJodHRwczovL21jcC5vbW5pZGltLmlvL21jcCJ9)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_omnidim-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=omnidim&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.omnidim.io%2Fmcp%22%7D)
 
 Anywhere else, ask your assistant to "connect to OmniDimension" and the `omnidim-connect` skill walks it through. The [MCP docs](https://docs.omnidim.io/docs/mcp) have the steps for each app.
