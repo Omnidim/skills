@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.25.0](https://github.com/Omnidim/skills/compare/v0.24.1...v0.25.0) (2026-12-05)
+
+
+### Added
+
+* add Cursor plugin manifest ([#37](https://github.com/Omnidim/skills/issues/37)) ([e20307e](https://github.com/Omnidim/skills/commit/e20307e4ccf211d3d83c0bbce89b1e21f5ab986f))
+
 ## [0.24.1](https://github.com/Omnidim/skills/compare/v0.24.0...v0.24.1) (2026-12-04)
 
 
