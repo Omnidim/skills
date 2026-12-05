@@ -1,0 +1,17 @@
+{
+  "name": "omnidim",
+  "owner": {
+    "name": "OmniDimension",
+    "url": "https://omnidim.io"
+  },
+  "metadata": {
+    "description": "OmniDimension voice agents, calls, campaigns, workflows and WhatsApp"
+  },
+  "plugins": [
+    {
+      "name": "omnidim",
+      "source": "./",
+      "description": "Build voice agents that answer and make phone calls, run call campaigns, review call logs, and automate workflows and WhatsApp."
+    }
+  ]
+}
