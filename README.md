@@ -5,6 +5,7 @@
 [![Release](https://img.shields.io/github/v/release/Omnidim/skills)](https://github.com/Omnidim/skills/releases)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-blue)](./LICENSE)
 [![Checked against the MCP server](https://github.com/Omnidim/skills/actions/workflows/check-against-server.yml/badge.svg)](https://github.com/Omnidim/skills/actions/workflows/check-against-server.yml)
+[![M8ven Score](https://m8ven.ai/badge/mcp/omnidim-skills-u6y4vv?v=3252980824cfb63bff3c408cfa5a4bf7)](https://m8ven.ai/mcp/omnidim-skills-u6y4vv?s=readme)
 
 These skills teach your AI assistant to build phone agents on [OmniDimension](https://omnidim.io). You describe the agent you want, and your assistant designs the call with you, sets up the voice and the number, and rings your phone so you can hear the agent before anyone else does.
 
