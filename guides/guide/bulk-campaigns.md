@@ -5,14 +5,12 @@ description: "The campaign lifecycle end to end: draft, batch contacts (two cont
 
 # Running outbound campaigns
 
-## Call only people who agreed
-- Before any contact goes in, the user confirms that every person on the list
-  agreed to get calls from their business. Without that, no campaign is created.
-- Ask for the user's do-not-call list and remove those numbers first. A dynamic
-  campaign applies both rules to each lead before `addBulkCallContact`.
-- `retryBulkCall` re-queues contacts that did not connect, not one person at a
-  time. If anyone asked not to be called after launch, build a new draft from
-  the unreached contacts without them instead of retrying.
+## Leave out people who opted out
+- Before the first contact goes in, ask once whether these people agreed to hear
+  from the business and whether anyone asked not to be called. Leave those
+  numbers out.
+- `retryBulkCall` re-queues every unreached contact. If someone opted out after
+  launch, put the rest in a new draft instead.
 
 ## Normal or dynamic
 - One-time list: a normal campaign. Create it as a draft with the first rows in

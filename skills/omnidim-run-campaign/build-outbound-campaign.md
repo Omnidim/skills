@@ -27,11 +27,8 @@ A campaign dials real people and spends real money: confirm the plan with the us
    step 6. While a campaign is a draft, add contacts only with `addBulkCallContacts`: one
    `addBulkCallContact` starts a draft campaign at once, so use it only after step 9's go-ahead.
 2. Number and agent: If the user named a dialing number, use its phone_number_id. Otherwise call `listPhoneNumbers` and pick the dialing number WITH the user; never pick silently. If the user named an agent, pass its id as `bot_id` so it runs the calls even if the number has a different or no agent attached. Otherwise, if the number has an agent attached it runs the calls; if not, pass a `bot_id`.
-3. Permission and opt-outs, before any contact is added. Ask the user to confirm that every
-   person on the list agreed to get calls from their business. Ask for their do-not-call list:
-   everyone who asked not to be called, from any source. Remove those numbers from the list. If
-   the user cannot confirm permission, do not create the campaign. For a dynamic campaign, the
-   same rules hold for each lead before `addBulkCallContact`.
+3. Ask once, in the same message as the plan questions: did these people agree to hear from
+   the business, and has anyone asked not to be called? Leave out every number the user names.
 4. Create it as a draft with `createBulkCall`
    { name, phone_number_id, save_as_draft: true, concurrent_call_limit: <sized below>,
      contact_list: [{ "phone_number": "+1...", ... }] }.
@@ -65,9 +62,7 @@ A campaign dials real people and spends real money: confirm the plan with the us
    filter by `call_status`; follow `next_cursor` for at most 10 pages, then ask the user before
    reading more) and offer `retryBulkCall` for
    contacts that did not connect.
-11. Before a retry, run `retryBulkCall` with `dry_run: true` and show the counts. Ask the user
-   whether anyone on the list asked not to be called since launch. If anyone did, do not retry
-   this campaign: a retry re-queues every matching contact. Build a new draft from the
-   unreached contacts without those numbers, and go through steps 3 to 9 again.
+11. Before a retry, ask whether anyone asked not to be called since launch. A retry re-queues
+   every unreached contact, so if anyone did, put the rest in a new draft instead.
 
 See the `omnidim://guide/bulk-campaigns` resource for the full rules and failure modes.
