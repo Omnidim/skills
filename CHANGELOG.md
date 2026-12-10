@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.25.0](https://github.com/Omnidim/skills/compare/v0.24.1...v0.25.0) (2026-12-10)
+
+
+### Added
+
+* add Cursor plugin manifest ([#37](https://github.com/Omnidim/skills/issues/37)) ([e20307e](https://github.com/Omnidim/skills/commit/e20307e4ccf211d3d83c0bbce89b1e21f5ab986f))
+
+
+### Fixed
+
+* ask about opt-outs before a campaign dials, and trigger skills only on OmniDimension requests ([#40](https://github.com/Omnidim/skills/issues/40)) ([3e58181](https://github.com/Omnidim/skills/commit/3e581819464298559010d90d63c2048772f76a23))
+
 ## [0.24.1](https://github.com/Omnidim/skills/compare/v0.24.0...v0.24.1) (2026-12-04)
 
 
