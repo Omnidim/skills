@@ -28,7 +28,7 @@ A campaign dials real people and spends real money: confirm the plan with the us
    `addBulkCallContact` starts a draft campaign at once, so use it only after step 9's go-ahead.
 2. Number and agent: If the user named a dialing number, use its phone_number_id. Otherwise call `listPhoneNumbers` and pick the dialing number WITH the user; never pick silently. If the user named an agent, pass its id as `bot_id` so it runs the calls even if the number has a different or no agent attached. Otherwise, if the number has an agent attached it runs the calls; if not, pass a `bot_id`.
 3. Ask once, in the same message as the plan questions: did these people agree to hear from
-   the business, and has anyone asked not to be called? Leave out every number the user names.
+   the business, and has anyone asked not to be called? Leave out every number the user names. For a dynamic campaign, ask it about the lead source.
 4. Create it as a draft with `createBulkCall`
    { name, phone_number_id, save_as_draft: true, concurrent_call_limit: <sized below>,
      contact_list: [{ "phone_number": "+1...", ... }] }.
@@ -54,7 +54,7 @@ A campaign dials real people and spends real money: confirm the plan with the us
 8. Check the agent's greeting against the `omnidim://guide/call-tips` resource (a name check of
    8 words or fewer loses far fewer calls in the first seconds). Suggest changes; never edit the
    agent without the user's yes.
-9. Show the user the plan (campaign id, contact count, numbers removed as opted out, concurrency, window, rotation) and get
+9. Show the user the plan (campaign id, contact count, numbers left out, concurrency, window, rotation) and get
    their explicit go-ahead. Then `bulkCallActions` with `action: "start"`.
 10. Watch it: `getBulkCallLiveStatus` for progress when the user asks; do not poll it in a loop.
    When it finishes, read per-contact outcomes
