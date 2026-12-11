@@ -1,0 +1,29 @@
+name: clawhub-publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Release tag to publish, for example v0.26.0
+        required: true
+        type: string
+      dry_run:
+        description: Preview only, publish nothing
+        required: false
+        type: boolean
+        default: false
+
+permissions: {}
+
+jobs:
+  publish:
+    permissions:
+      actions: read
+      contents: read
+      id-token: write
+    uses: openclaw/clawhub/.github/workflows/package-publish.yml@6edf607f1d549f64b91638dfa9711c11bd08fb71
+    with:
+      source: Omnidim/skills@${{ inputs.ref }}
+      family: bundle-plugin
+      owner: omnidim
+      dry_run: ${{ inputs.dry_run }}
