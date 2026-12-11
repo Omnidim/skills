@@ -27,3 +27,4 @@ jobs:
       family: bundle-plugin
       version: ${{ inputs.version }}
       dry_run: ${{ inputs.dry_run }}
+      wait_for_publication: false
