@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.25.1](https://github.com/Omnidim/skills/compare/v0.25.0...v0.25.1) (2026-12-11)
+
+
+### Fixed
+
+* stop the campaign playbook when the contacts did not agree to be called ([#45](https://github.com/Omnidim/skills/issues/45)) ([c51d77a](https://github.com/Omnidim/skills/commit/c51d77a30511313de277a031a023084d3c534e61))
+
 ## [0.25.0](https://github.com/Omnidim/skills/compare/v0.24.1...v0.25.0) (2026-12-10)
 
 
