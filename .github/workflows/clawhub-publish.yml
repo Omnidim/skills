@@ -29,6 +29,5 @@ jobs:
     with:
       source: Omnidim/skills@${{ inputs.ref }}
       family: bundle-plugin
-      owner: omnidim
       version: ${{ inputs.version }}
       dry_run: ${{ inputs.dry_run }}
