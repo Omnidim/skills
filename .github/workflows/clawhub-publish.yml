@@ -3,10 +3,6 @@ name: clawhub-publish
 on:
   workflow_dispatch:
     inputs:
-      ref:
-        description: Release tag to publish, for example v0.26.0
-        required: true
-        type: string
       version:
         description: Version without the v, for example 0.26.0
         required: true
@@ -27,7 +23,7 @@ jobs:
       id-token: write
     uses: openclaw/clawhub/.github/workflows/package-publish.yml@6edf607f1d549f64b91638dfa9711c11bd08fb71
     with:
-      source: Omnidim/skills@${{ inputs.ref }}
+      source: Omnidim/skills@${{ github.sha }}
       family: bundle-plugin
       version: ${{ inputs.version }}
       dry_run: ${{ inputs.dry_run }}

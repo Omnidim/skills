@@ -22,4 +22,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.release.outputs.tag_name }}
           VERSION: ${{ steps.release.outputs.version }}
-        run: gh workflow run clawhub-publish.yml --repo "$GITHUB_REPOSITORY" -f ref="$TAG" -f version="$VERSION"
+        run: gh workflow run clawhub-publish.yml --repo "$GITHUB_REPOSITORY" --ref "$TAG" -f version="$VERSION"
