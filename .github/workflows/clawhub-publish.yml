@@ -23,7 +23,7 @@ jobs:
       id-token: write
     uses: openclaw/clawhub/.github/workflows/package-publish.yml@6edf607f1d549f64b91638dfa9711c11bd08fb71
     with:
-      source: Omnidim/skills@${{ github.sha }}
+      source: Omnidim/skills@${{ github.ref }}
       family: bundle-plugin
       version: ${{ inputs.version }}
       dry_run: ${{ inputs.dry_run }}
