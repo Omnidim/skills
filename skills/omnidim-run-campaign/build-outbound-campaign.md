@@ -30,8 +30,8 @@ A campaign dials real people and spends real money: confirm the plan with the us
 3. Ask once, in the same message as the plan questions: did these people agree to hear from
    the business, and has anyone asked not to be called? Leave out every number the user names.
    For a dynamic campaign, ask it about the lead source. If the user says they did not agree, or
-   does not know, stop: create nothing. Say in one line that calling people who did not agree can
-   break telemarketing rules, and offer to run it with only the contacts who agreed.
+   does not know, stop: create nothing. Say in one line that calling people without their agreement
+   can break telemarketing rules, and offer to run it with only the contacts who agreed (ask which).
    Once the user says they agreed, create it as a draft with `createBulkCall`
    { name, phone_number_id, save_as_draft: true, concurrent_call_limit: <sized below>,
      contact_list: [{ "phone_number": "+1...", ... }] }.
