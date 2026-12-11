@@ -7,6 +7,10 @@ on:
         description: Release tag to publish, for example v0.26.0
         required: true
         type: string
+      version:
+        description: Version without the v, for example 0.26.0
+        required: true
+        type: string
       dry_run:
         description: Preview only, publish nothing
         required: false
@@ -26,4 +30,5 @@ jobs:
       source: Omnidim/skills@${{ inputs.ref }}
       family: bundle-plugin
       owner: omnidim
+      version: ${{ inputs.version }}
       dry_run: ${{ inputs.dry_run }}
