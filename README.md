@@ -40,7 +40,9 @@ The last line opens your browser so you can sign in. Hermes asks you before anyt
 
 What the Hermes plugin does: it adds the skills and a connection to OmniDimension's hosted server, `https://mcp.omnidim.io/mcp`. Each tool call and its arguments go to OmniDimension, and the results (agents, numbers, call transcripts, contacts, messages) come back into Hermes. If you'd rather run the server on your own machine with an API key, use the [npm package](https://github.com/Omnidim/omnidim-mcp-server) instead. Tools can place calls, start campaigns, send WhatsApp messages and buy numbers, and those cost money from your OmniDimension balance. Hermes keeps and refreshes your sign-in. The plugin runs no code on your machine: no shell commands, no background processes and no telemetry.
 
-**Codex** gets all the skills and the connection as a plugin:
+**Codex and ChatGPT** get all the skills and the connection from the [plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b06efbef0008191886ffe2fec7d1d86). In the Codex app or ChatGPT, open **Plugins**, search for OmniDimension and select the plus button. In the Codex CLI, type `/plugins` and install OmniDimension.
+
+To install the latest release from this repo instead:
 
 ```
 codex plugin marketplace add Omnidim/skills
