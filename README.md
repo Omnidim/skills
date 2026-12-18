@@ -60,7 +60,7 @@ gemini extensions install https://github.com/Omnidim/skills
 
 Then start Gemini and run `/mcp auth omnidim` to sign in.
 
-**The skills in Codex, Grok Build, Copilot, OpenCode** and [more](https://github.com/vercel-labs/skills#readme):
+**The skills in Codex, Grok Build, Copilot, OpenCode** and [more](https://github.com/vercel-labs/skills#readme), from [our skills.sh listing](https://skills.sh/omnidim/skills):
 
 ```
 npx skills add Omnidim/skills --skill '*' -g -y
