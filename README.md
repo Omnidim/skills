@@ -75,6 +75,16 @@ The skills work through the [OmniDimension MCP server](https://github.com/Omnidi
 
 Anywhere else, ask your assistant to "connect to OmniDimension" and the `omnidim-connect` skill walks it through. The [MCP docs](https://docs.omnidim.io/docs/mcp) have the steps for each app.
 
+## Let your coding assistant read the docs
+
+Docs MCP lets a coding assistant search the OmniDimension docs and API reference and find the right API call. It needs no sign-in.
+
+```bash
+claude mcp add --transport http omnidim-docs https://docs.omnidim.io/mcp --scope user
+```
+
+For every other client, see the [Docs MCP guide](https://docs.omnidim.io/docs/mcp/docs-server).
+
 ## Skills
 
 In the order you usually need them:
