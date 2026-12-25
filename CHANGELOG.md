@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.26.0](https://github.com/Omnidim/skills/compare/v0.25.1...v0.26.0) (2026-12-25)
+
+
+### Added
+
+* attach a skills index and one archive per skill to each release ([#59](https://github.com/Omnidim/skills/issues/59)) ([50f0400](https://github.com/Omnidim/skills/commit/50f0400ed01142324ffe833873c6db7fb9953d4e))
+
 ## [0.25.1](https://github.com/Omnidim/skills/compare/v0.25.0...v0.25.1) (2026-12-11)
 
 
