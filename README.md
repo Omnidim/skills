@@ -21,12 +21,13 @@ Say you run a plumbing company. You tell Claude "build an agent that answers our
 
 On Claude Code before version 2.1.275, run `/plugin marketplace add Omnidim/skills`, then `/plugin install omnidim@omnidim`.
 
-**claude.ai and the Claude desktop app** (paid plans):
+**Claude.ai and the Claude desktop app** connect with one link:
 
-1. Open **Customize**, then **Plugins**.
-2. Click **Add**, then **Add marketplace**, and enter `Omnidim/skills`.
-3. Install **OmniDimension**.
-4. On the plugin's **Connectors** tab, connect OmniDimension and sign in.
+1. Open the [connectors page](https://claude.ai/customize/connectors), select **Add**, then **Add custom connector**.
+2. Name it OmniDimension and paste `https://mcp.omnidim.io/mcp`.
+3. Connect it and sign in.
+
+This works on every Claude plan. On Team and Enterprise plans, an owner adds it first. The [Claude guide](https://docs.omnidim.io/docs/mcp/connect/claude-desktop) has the details.
 
 **Hermes Agent** (0.23 or later) gets all the skills and the connection:
 
