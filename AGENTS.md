@@ -48,6 +48,6 @@ The [MCP server](https://github.com/Omnidim/omnidim-mcp-cloud) serves `skills/` 
 
 - Use Conventional Commit titles. [release-please](release-please-config.json) lists `feat`, `fix` and `revert` in the changelog.
 - release-please opens the release PR from `main`. Merging that PR tags the release and starts the ClawHub publish.
-- The release also gets `index.json` and one ZIP per skill as files. `https://omnidim.io/.well-known/agent-skills/index.json` redirects to the index of the latest release.
+- The release also starts `attach-skills-index`, which adds `index.json` and one ZIP per skill to it. If that run fails, start it again by hand with the release tag. `https://omnidim.io/.well-known/agent-skills/index.json` redirects to the index of the latest release.
 - release-please writes `CHANGELOG.md`, `.release-please-manifest.json` and the `version` in the manifests. Leave all of them to it.
 - The server takes `skills/` and `guides/` from `main`, not from a release tag. Its [`skills-sync` workflow](https://github.com/Omnidim/omnidim-mcp-cloud/blob/main/.github/workflows/skills-sync.yml) opens a PR there every day when they differ.

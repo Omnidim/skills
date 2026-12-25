@@ -1,6 +1,6 @@
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -11,7 +11,8 @@ if (!outArg || !downloadUrl) {
 }
 
 const out = resolve(outArg);
-const skillsFolder = join(dirname(fileURLToPath(import.meta.url)), "..", "skills");
+const repo = join(dirname(fileURLToPath(import.meta.url)), "..");
+const skillsFolder = join(repo, "skills");
 
 function frontmatter(skill) {
   const text = readFileSync(join(skillsFolder, skill, "SKILL.md"), "utf8");
@@ -25,12 +26,13 @@ function frontmatter(skill) {
 }
 
 function archive(skill) {
-  const folder = join(skillsFolder, skill);
-  const files = execFileSync("git", ["ls-files", "."], { cwd: folder });
-  const file = join(out, `${skill}.zip`);
-  rmSync(file, { force: true });
-  execFileSync("zip", ["-q", "-X", file, "-@"], { cwd: folder, input: files });
-  return createHash("sha256").update(readFileSync(file)).digest("hex");
+  const zip = execFileSync(
+    "git",
+    ["archive", "--format=zip", "--mtime=2000-01-01T00:00:00Z", `HEAD:skills/${skill}`],
+    { cwd: repo, env: { ...process.env, TZ: "UTC" }, maxBuffer: 64 * 1024 * 1024 },
+  );
+  writeFileSync(join(out, `${skill}.zip`), zip);
+  return createHash("sha256").update(zip).digest("hex");
 }
 
 mkdirSync(out, { recursive: true });

@@ -21,17 +21,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.release.outputs.tag_name }}
-          VERSION: ${{ steps.release.outputs.version }}
-        run: gh workflow run clawhub-publish.yml --repo "$GITHUB_REPOSITORY" --ref "$TAG" -f version="$VERSION"
+        run: gh workflow run attach-skills-index.yml --repo "$GITHUB_REPOSITORY" --ref "$TAG" -f tag="$TAG"
       - if: ${{ steps.release.outputs.release_created }}
-        uses: actions/checkout@v7
-        with:
-          ref: ${{ steps.release.outputs.tag_name }}
-      - name: Attach the skills index and archives to the release
-        if: ${{ steps.release.outputs.release_created }}
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.release.outputs.tag_name }}
-        run: |
-          node scripts/build-skills-index.mjs dist "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
-          gh release upload "$TAG" dist/* --clobber
+          VERSION: ${{ steps.release.outputs.version }}
+        run: gh workflow run clawhub-publish.yml --repo "$GITHUB_REPOSITORY" --ref "$TAG" -f version="$VERSION"

@@ -1,0 +1,25 @@
+name: attach-skills-index
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, for example v0.26.0
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+      - run: node scripts/build-skills-index.mjs dist "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
+      - run: gh release upload "$TAG" dist/*.zip dist/index.json --clobber
