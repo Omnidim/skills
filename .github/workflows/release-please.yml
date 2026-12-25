@@ -21,5 +21,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.release.outputs.tag_name }}
+        run: gh workflow run attach-skills-index.yml --repo "$GITHUB_REPOSITORY" --ref "$TAG" -f tag="$TAG"
+      - if: ${{ steps.release.outputs.release_created }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.release.outputs.tag_name }}
           VERSION: ${{ steps.release.outputs.version }}
         run: gh workflow run clawhub-publish.yml --repo "$GITHUB_REPOSITORY" --ref "$TAG" -f version="$VERSION"
