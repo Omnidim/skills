@@ -22,4 +22,5 @@ jobs:
         with:
           ref: refs/tags/${{ inputs.tag }}
       - run: node scripts/build-skills-index.mjs dist "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
-      - run: gh release upload "$TAG" dist/*.zip dist/index.json --clobber
+      - run: gh release upload "$TAG" dist/*.zip --clobber
+      - run: gh release upload "$TAG" dist/index.json --clobber
